@@ -1,0 +1,45 @@
+package core;
+
+import java.util.Scanner;
+
+public class DanhSachDoiTuongSinhVien1 {
+	private static class Sv{
+		private String ma, ten, lop, ns;
+		private double gpa;
+		
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n=sc.nextInt();
+		Sv[] a=new Sv[n];
+		for(int i=0;i<n;i++) {
+			sc.nextLine();
+			a[i] = new Sv();
+			if(i+1<10) {
+				a[i].ma = "B20DCCN00"+(i+1);
+			}else {
+				a[i].ma = "B20DCCN0" + (i+1);
+			}
+			a[i].ten=sc.nextLine();
+			a[i].lop = sc.nextLine();
+			a[i].ns = sc.nextLine();
+			a[i].gpa=sc.nextDouble();
+			StringBuilder sb = new StringBuilder(a[i].ns);
+			if(sb.charAt(1)=='/') {
+				sb.insert(0, "0");
+			}
+			if(sb.charAt(4)=='/') {
+				sb.insert(3, "0");
+			}
+			a[i].ns = sb.toString();
+		}
+		for(int i=0;i<n;i++) {
+			System.out.print(a[i].ma+" "+a[i].ten+" "+a[i].lop+" "+ a[i].ns+" ");
+			System.out.printf("%.2f", a[i].gpa);
+			System.out.println();
+		}
+		
+		
+		sc.close();
+	}
+}
