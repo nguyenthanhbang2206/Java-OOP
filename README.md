@@ -1,13 +1,27 @@
 # Java Core & OOP Exercises
 
-Repository containing solutions and practice exercises for Java Core and Object-Oriented Programming coursework.
+Complete collection of Java Core, Object-Oriented Programming, Data Structures, and File I/O solutions developed during coursework from December 2025 to May 2026.
 
-## Progress
+## Project Structure
 
-- [x] Project setup and environment configuration
-- [x] Chapter 1: Basic Java Syntax, Primes, Fibonacci & Graph Representations
-- [x] Chapter 2: Strings, Matrices, Sorting Algorithms & Combinatorics
-- [x] Chapter 3: Classes, Objects, Encapsulation & Inheritance (`Bai3` - `Bai6`, `BaiTap`)
-- [x] Chapter 4: Collections, `Comparable`/`Comparator` & File I/O Basics
-- [x] Chapter 5: Binary Streams, Midterm Labs (`TH2`, `TH3`, `test`) & Management Models
-- [ ] Chapter 6: Comprehensive OOP Systems & Advanced Algorithms
+- `Java/src/core` - 216 core algorithm, OOP, collection, and file I/O exercises
+- `Java/src/Bai3` - `Bai6` - Weekly OOP laboratory assignments (encapsulation, inheritance, polymorphism)
+- `Java/src/BaiTap` - Vehicle management mini-project
+- `Java/src/File` - Text and binary object stream I/O utilities
+- `Java/src/TH2`, `Java/src/TH3`, `Java/src/test` - Practical exam solutions
+
+## Topics Covered
+
+1. **Basic Syntax & Number Theory** - Primes, factorization, GCD/LCM, Fibonacci, graph representation
+2. **Strings, Matrices & Sorting** - Text normalization, matrix operations, classic sorting traces, combinatorics
+3. **OOP Fundamentals** - Encapsulation, constructors, `toString()`, generics
+4. **Inheritance & Polymorphism** - Abstract classes, method overriding, `Comparable` / `Comparator`
+5. **File & Stream I/O** - `Scanner`, `ObjectInputStream`, serialization, frequency maps
+6. **Domain Modeling & Relational Systems** - Invoicing, payroll, admissions, telecom/utility billing, rankings
+7. **Algorithms & Data Structures** - BigInteger arithmetic, `Stack`, `Deque`, BFS state search
+
+## Build
+
+```bash
+javac -d Java/bin -encoding UTF-8 $(find Java/src -name "*.java")
+```
